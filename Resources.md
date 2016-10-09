@@ -34,5 +34,5 @@ D3.js is a Javascript library. Although you can do a certain amount by just cutt
 
 ## Python
 
-Python is recommended as a great language for data cleaning and data wrangling. The [IPython notebook gallery](https://github.com/ipython/ipython/wiki/A-gallery-of-interesting-IPython-Notebooks) is an excellent starting point. 
+Python is recommended as a handy language for data cleaning and data wrangling, and [IPython Notebooks](https://github.com/ipython/ipython/wiki) are very convenient for developing code that uses plotting and images. The [IPython notebook gallery](https://github.com/ipython/ipython/wiki/A-gallery-of-interesting-IPython-Notebooks) is an excellent starting point. 
 Especially see [the notebooks on data visualization](https://github.com/ipython/ipython/wiki/A-gallery-of-interesting-IPython-Notebooks#data-visualization-and-plotting).
