@@ -13,6 +13,7 @@ We will focus on CSV and JSON file formats. You can easily create or convert a s
 
 ## Open Data
 
+For an extensive list of resources, see [http://raw-text.io/open-data-resources/](http://raw-text.io/open-data-resources/).
 
 ## Data Visualisation
 
