@@ -20,7 +20,7 @@ The D3.js website has [lots of documentation](https://github.com/d3/d3/wiki), in
 
 * There is also a lynda.com course: [Data Visualization with D3.js](https://www.lynda.com/D3js-tutorials/Data-Visualization-D3js/162449-2.html)
 
-D3.js is a Javascript library. Although you can do a certain amount by just cutting and pasting existing code, you might decide to find out more about the JavaScript language. 
+D3.js is a Javascript library. Although you can do a certain amount by just cutting and pasting existing code, you might decide to find out more about the JavaScript language. There are two lynda.com courses for beginners:
 
 * [Introducing the JavaScript Language](https://www.lynda.com/JavaScript-tutorials/Introducing-JavaScript-Language/123563-2.html)
 * [JavaScript Essential Training](https://www.lynda.com/JavaScript-tutorials/JavaScript-Essential-Training/81266-2.html)
