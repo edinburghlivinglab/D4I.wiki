@@ -1,1 +1,1 @@
-Welcome to the D4I wiki!
+Landing page for some D4I materials about data and data visualisation.
