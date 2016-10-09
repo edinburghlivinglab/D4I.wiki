@@ -16,4 +16,11 @@ The following two pages have an orientation towards programming with the [Python
 
 It's difficult to give a short overview of data visualisation resources, since there is so much around. However, the [D3.js](https://d3js.org) library will provide you with a great set of tools. 
 
-D3.js is a Javascript library. Although you can do a certain amount by just cutting and pasting existing code, you might decide to find out more about the JavaScript library. 
+The D3.js website has [lots of documentation](https://github.com/d3/d3/wiki), including [third party tutorials](https://github.com/d3/d3/wiki/Tutorials). 
+
+* There is also a lynda.com course: [Data Visualization with D3.js](https://www.lynda.com/D3js-tutorials/Data-Visualization-D3js/162449-2.html)
+
+D3.js is a Javascript library. Although you can do a certain amount by just cutting and pasting existing code, you might decide to find out more about the JavaScript language. 
+
+* [Introducing the JavaScript Language](https://www.lynda.com/JavaScript-tutorials/Introducing-JavaScript-Language/123563-2.html)
+* [JavaScript Essential Training](https://www.lynda.com/JavaScript-tutorials/JavaScript-Essential-Training/81266-2.html)
