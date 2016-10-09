@@ -9,6 +9,8 @@ The following two pages have an orientation towards programming with the [Python
 * [What is Data?](https://github.com/edinburghlivinglab/dds-notebooks/blob/master/notebooks/what_is_data.ipynb)
 * [Data Formats](https://github.com/edinburghlivinglab/dds-notebooks/blob/master/notebooks/data_formats.ipynb)
 
+We will focus on CSV and JSON file formats. You can easily create or convert a spreadsheet to CSV using Excel, OpenOffice or Google Sheets. There are a number of online tools for converting from CSV to JSON, such as [CSVJSON](http://www.csvjson.com/csv2json).
+
 ## Open Data
 
 
