@@ -15,6 +15,8 @@ We will focus on CSV and JSON file formats. You can easily create or convert a s
 
 For an extensive list of resources, see [http://raw-text.io/open-data-resources/](http://raw-text.io/open-data-resources/).
 
+And [here is a post on open data and UK waste management](http://opendata-aha.net/where-is-all-the-open-data-for-waste-management/)!
+
 ## Data Visualisation
 
 It's difficult to give a short overview of data visualisation resources, since there is so much around. However, the [D3.js](https://d3js.org) library will provide you with a great set of tools. 
