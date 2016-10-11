@@ -10,7 +10,7 @@ Landing page for some D4I materials about data and data visualisation.
 
 # Working with JavaScript and D3.js
 
-We will be using Chrome as the environment for running D3.js examples. In order to get this to work on your own computer, you'll need to run a local web server. If you have Python installed, this is very simple:
+We will be using Chrome as the environment for running D3.js examples. In order to get this to work on your own computer, you'll need to run a local web server. If you have Python installed, this is very simple. First go to the directory which contains the `.html` pages that you want to work with. Then start up a server as follows:
 
 ### Python 2
 ```
@@ -22,4 +22,4 @@ python -m SimpleHHTPServer 8000
 python -m http.server 8000
 ```
 
-You will now be able to view pages by navigating to `http://localhost:8000`.
+You will now be able to view pages by navigating to `http://localhost:8000/`.
