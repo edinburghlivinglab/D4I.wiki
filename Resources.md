@@ -21,6 +21,8 @@ And [here is a post on open data and UK waste management](http://opendata-aha.ne
 
 It's difficult to give a short overview of data visualization resources, since there is so much around. However, the [D3.js](https://d3js.org) library will provide you with a excellent set of tools for interactive visualization. 
 
+[NVD3](http://nvd3.org) is a collection of re-usable charts and chart components for D3.js. 
+
 The D3.js website has [lots of documentation](https://github.com/d3/d3/wiki), including [third party tutorials](https://github.com/d3/d3/wiki/Tutorials). 
 
 * There is also a lynda.com course: [Data Visualization with D3.js](https://www.lynda.com/D3js-tutorials/Data-Visualization-D3js/162449-2.html)
