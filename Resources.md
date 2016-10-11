@@ -25,6 +25,8 @@ It's difficult to give a short overview of data visualization resources, since t
 
 The D3.js website has [lots of documentation](https://github.com/d3/d3/wiki), including [third party tutorials](https://github.com/d3/d3/wiki/Tutorials). 
 
+[Enter, Update, Exit](https://medium.com/@c_behrens/enter-update-exit-6cafc6014c36#.5fxwsnlbk) is a useful tutorial on how D3.js deals dynamically with data.
+
 * There is also a lynda.com course: [Data Visualization with D3.js](https://www.lynda.com/D3js-tutorials/Data-Visualization-D3js/162449-2.html)
 
 ## JavaScript
