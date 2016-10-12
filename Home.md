@@ -34,6 +34,11 @@ Create a folder, e.g. `dataviz`, where you will put your exercises. Inside that,
 * [Data prep in Python](https://github.com/edinburghlivinglab/D4I/blob/master/viz/python/Simplify_Bin_Sensor_Data.ipynb)
 * [Simplified JSON dataset for examples](https://raw.githubusercontent.com/edinburghlivinglab/D4I/master/viz/data/binsensorsimple.json) &mdash; download it into your `data` folder.
 
+Also might be useful:
+
+* [JSON Viewer](http://jsonviewer.stack.hu)
+* [Codepen.io](http://codepen.io)
+
 ## Examples HTML Pages
 
 Download these into your `dataviz` folder.
