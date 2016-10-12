@@ -2,7 +2,8 @@ Landing page for some D4I materials about data and data visualisation.
 
 # Starting Points
 
-* [Slides 1](https://edinburghlivinglab.github.io/D4I/data_intro.html) 
+* [Slides 1](https://edinburghlivinglab.github.io/D4I/data_intro.html)
+* [Slides 2](https://edinburghlivinglab.github.io/D4I/viz_intro.html) 
 * [Open Data Intro](https://github.com/edinburghlivinglab/D4I/blob/master/assets/d4i_open_data.pdf)
 * [[Resources Page|Resources]]
 
