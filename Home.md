@@ -36,8 +36,9 @@ Create a folder, e.g. `dataviz`, where you will put your exercises. Inside that,
 
 Also might be useful:
 
-* [JSON Viewer](http://jsonviewer.stack.hu)
-* [Codepen.io](http://codepen.io)
+* [JSON Viewer](http://jsonviewer.stack.hu) &mdash; easier way of visualising JSON files
+* [Codepen.io](http://codepen.io) &mdash; online page to help you see how JavaScript, CSS, and HTML interact
+* [JSFiddle](https://jsfiddle.net) &mdash; similar to Codepen
 
 ## Examples HTML Pages
 
