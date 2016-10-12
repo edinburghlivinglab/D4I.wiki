@@ -24,3 +24,11 @@ python -m http.server 8000
 ```
 
 You will now be able to view pages by navigating to `http://localhost:8000/`.
+
+## Examples
+
+* [Example 1-1](https://raw.githubusercontent.com/edinburghlivinglab/D4I/master/viz/example1-1.html)
+* [Example 1-2](https://raw.githubusercontent.com/edinburghlivinglab/D4I/master/viz/example1-2.html)
+* [Example 1-3](https://raw.githubusercontent.com/edinburghlivinglab/D4I/master/viz/example1-3.html)
+* [Example 1-4](https://raw.githubusercontent.com/edinburghlivinglab/D4I/master/viz/example1-4.html)
+* [Example 1-5](https://raw.githubusercontent.com/edinburghlivinglab/D4I/master/viz/example1-5.html)
