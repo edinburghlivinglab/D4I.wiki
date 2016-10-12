@@ -25,7 +25,12 @@ python -m http.server 8000
 
 You will now be able to view pages by navigating to `http://localhost:8000/`.
 
-## Examples
+## Example Dataset (Bin Sensor Data)
+
+* [Data prep in Python](https://github.com/edinburghlivinglab/D4I/blob/master/viz/python/Simplify_Bin_Sensor_Data.ipynb)
+* [Simplified JSON dataset for examples](https://raw.githubusercontent.com/edinburghlivinglab/D4I/master/viz/data/binsensorsimple.json)
+
+## Examples HTML Pages
 
 * [Example 1-1](https://raw.githubusercontent.com/edinburghlivinglab/D4I/master/viz/example1-1.html)
 * [Example 1-2](https://raw.githubusercontent.com/edinburghlivinglab/D4I/master/viz/example1-2.html)
