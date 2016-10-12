@@ -15,7 +15,7 @@ We will be using Chrome as the environment for running D3.js examples. In order 
 
 ### Python 2
 ```
-python -m SimpleHHTPServer 8000
+python -m SimpleHTTPServer 8000
 ```
 ### Python 3
 
